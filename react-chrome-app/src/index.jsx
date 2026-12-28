@@ -24,7 +24,7 @@ globalStyles.innerHTML = `
   }
 `;
 document.body.appendChild(rootElement);
-document.body.appendChild(globalStyles);
+// document.body.appendChild(globalStyles);
 
 const root = ReactDOM.createRoot(rootElement);
 root.render(
